@@ -28,3 +28,14 @@ Input: prompts/3-web-api-plan.md
 Output: config-service/
 Reflections (narrative assessments of the response): It is WAY quicker and cheaper than having a senior dev do this by hand. 
 I am not sure I like the way it created the DTOs for success and error responses. I am not sure what I would have done, I feel there is a smell there. I was also not liking it using inline SQL... Then i remembered that we explicitly told it to not use ORM. Hence why it probably did not use EF Migrations. I also did not see any unit or intergrations tests being created by the agent. I am not sure why it did not create them. Overall for 1.5hrs of prompting and reviewing and 25min of waiting the results are amazing. How long would it have taken to write this by hand?
+
+
+
+Prompt: I want to collaborate on creating an ABOUT.md file... This will be used a context for an AI agent to use later on. The @/project/memory/ABOUT.md needs to be edited. Please have a look at the current structure (do not change it). It needs to be about the client react application that consumes the API implemented in the folder C:\Users\rafae\ai-course\module1\config-service. Thanks
+Mode: Act
+Context: Clean
+Model (LLM model and version): Claude 4.5 Sonnet
+Input: @/project/memory/ABOUT.md and C:\Users\rafae\ai-course\module1\config-service
+Output: @/project/memory/ABOUT.md
+Cost (total cost of the full run): $0.2175
+Reflections (narrative assessments of the response): I find it difficult to figure out what should be included and how it should be included. This has helped me a lot more to understand about planning. 
