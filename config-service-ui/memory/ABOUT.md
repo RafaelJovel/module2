@@ -4,7 +4,7 @@ Configuration Manager UI
 
 # description
 
-A web-based administrative interface for centralized configuration management. This single-page application provides administrators with tools to create, view, edit, and manage application configurations stored in the Configuration Service backend. Built with TypeScript and Web Components (not React), it offers a clean, responsive interface for managing configuration data across multiple applications in an organization.
+A web-based administrative interface for centralized configuration management. This single-page application provides administrators with tools to create, view, edit, and manage application configurations stored in the Configuration Service backend. Built with React and TypeScript, it offers a clean, responsive interface for managing configuration data across multiple applications in an organization.
 
 # justification 
 
