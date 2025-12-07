@@ -39,3 +39,13 @@ Input: @/project/memory/ABOUT.md and C:\Users\rafae\ai-course\module1\config-ser
 Output: @/project/memory/ABOUT.md
 Cost (total cost of the full run): $0.2175
 Reflections (narrative assessments of the response): I find it difficult to figure out what should be included and how it should be included. This has helped me a lot more to understand about planning. 
+
+
+Prompt: Have a look at @/config-service-ui/memory/ABOUT.md . You are a expert front-end senior dev. I now want to create the @/config-service-ui/memory/ARCHITECTURE.md file. What sort of things should I put in it? This is meant to act as the architeture context for the application described in the @/config-service-ui/memory/ABOUT.md  file. We need to think about atomic design of the components, using type script, the testing approach etc. What should be in the file?
+Mode: Plan
+Context: Clean
+Model (LLM model and version): Claude 4.5 Sonnet
+Input: as above
+Output: @/project/memory/ARCHITECTURE.md
+Cost (total cost of the full run): $0.0859
+Reflections (narrative assessments of the response): That was alot easier than I thought. Having said that, I am not sure if what I needed to add has been added. Do we only find out once the code cutting starts?
